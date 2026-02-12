@@ -14,3 +14,4 @@ To perform heterogeneous data analysis on Fisher's Iris dataset using Python and
     The program could be improved by:
     Handling file errors more gracefully than a sys.exit(1)
     
+This project was created with the use of Gemini AI. Here is my full Chat log https://gemini.google.com/share/9fa8ce16bca9.
