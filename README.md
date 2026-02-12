@@ -8,7 +8,7 @@ To perform heterogeneous data analysis on Fisher's Iris dataset using Python and
         Path to CSV files containing measured petal and sepal lengths and widths for 3 species of plants
 ## c): Output 
     The program prints the first 8 rows of the combined dataframe, a correlation matrix, and the mean, median, and standard deviation for the data.
-    A written summary is also posted below the output
+    A written summary is also posted below the output comparing the species
 
 ## d) Possible Improvements
     The program could be improved by:
